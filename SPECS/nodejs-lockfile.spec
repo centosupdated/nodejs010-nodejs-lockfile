@@ -3,8 +3,8 @@
 %{?nodejs_find_provides_and_requires}
 
 Name:           %{?scl_prefix}nodejs-lockfile
-Version:        0.4.2
-Release:        2%{?dist}
+Version:        1.0.0
+Release:        1%{?dist}
 Summary:        A very polite lock file utility
 
 Group:          System Environment/Libraries
@@ -48,6 +48,9 @@ rm -rf %buildroot
 %doc LICENSE README.md
 
 %changelog
+* Fri Jan 09 2015 Tomas Hrcka <thrcka@redhat.com> - 1.0.0-1
+- New upstream release 1.0.0
+
 * Thu Oct 17 2013 Tomas Hrcka <thrcka@redhat.com> - 0.4.2-2
 - replace provides and requires with macro
 
